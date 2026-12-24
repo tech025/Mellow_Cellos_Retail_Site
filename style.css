@@ -383,3 +383,182 @@ img {
     gap: 24px;
   }
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 120px 32px 40px;
+  }
+
+  .navbar {
+    padding: 8px 16px;
+  }
+
+  .nav-options {
+    gap: 16px;
+  }
+
+  .nav-options ul {
+    gap: 14px;
+  }
+
+  #about,
+  .page-heading,
+  .page-description,
+  #checkout,
+  .checkout-orders,
+  .site-footer {
+    position: static;
+  }
+
+  .footer-content {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  p,
+  figcaption,
+  li {
+    font-size: 16px;
+  }
+
+  body {
+    max-width: 100%;
+    padding: 132px 16px 32px;
+  }
+
+  .navbar {
+    min-height: 92px;
+    align-items: flex-start;
+    padding: 8px 10px;
+  }
+
+  .nav-options {
+    min-width: 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .logo {
+    width: 52px;
+  }
+
+  .nav-options ul {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+
+  .nav-options li,
+  .nav-dropdown summary,
+  .nav-links a,
+  .dropdown-menu a {
+    font-size: 14px;
+  }
+
+  .nav-options .dropdown-menu {
+    max-width: calc(100vw - 20px);
+  }
+
+  .cart-link {
+    align-self: flex-start;
+  }
+
+  .cart-link svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  #about {
+    margin: 0;
+  }
+
+  #about ul {
+    padding: 16px;
+  }
+
+  .lesson-times {
+    padding: 8px 0;
+  }
+
+  .product-catalog {
+    width: 100%;
+  }
+
+  .product-card,
+  .checkout-orders {
+    max-width: 100%;
+  }
+
+  .product-card figure {
+    margin: 12px;
+  }
+
+  .checkout-item {
+    align-items: center;
+  }
+
+  .checkout-item-image {
+    flex-basis: 64px;
+    width: 64px;
+    height: 64px;
+  }
+
+  #checkout {
+    margin: 0;
+    padding: 12px 0;
+  }
+
+  .checkout-orders {
+    margin: 12px 0 0;
+  }
+
+  .footer-content {
+    gap: 16px;
+    padding: 24px 16px;
+  }
+
+  .footer-links {
+    width: 100%;
+  }
+
+  .footer-bottom {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  body {
+    padding-top: 150px;
+  }
+
+  .nav-options ul {
+    max-width: 250px;
+  }
+
+  .footer-links {
+    gap: 16px;
+  }
+}
